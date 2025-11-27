@@ -1,0 +1,52 @@
+/* Example CSS */
+.container {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 32px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(177, 236, 14, 0.08);
+}
+.nav {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+button {
+  padding: 8px 15px;
+  border-radius: 6px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-right: 8px;
+  transition: background 0.2s;
+}
+.edit-btn { background: #05c92c; color: #cf1e45; }
+.edit-btn:hover { background: #059635;}
+.delete-btn { background: #d32f2f; color: #470404; }
+.delete-btn:hover { background: #9a2727;}
+.select-multiple {
+  background: #729a1b;
+  color: #781334;
+  margin-bottom: 16px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #b40b0b;
+  text-align: left;
+}
+th {
+  background: #5b5bd4;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .container { padding: 9px; }
+  table, tbody, td, tr { font-size: 0.9rem }
+}
+  
